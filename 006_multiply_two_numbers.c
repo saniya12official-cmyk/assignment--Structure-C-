@@ -1,0 +1,10 @@
+/* 6. Multiply two numbers */
+#include <stdio.h>
+
+int main(void) {
+    int a, b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+    printf("Product = %d\n", a * b);
+    return 0;
+}
